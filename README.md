@@ -87,6 +87,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Easy Languages](https://www.easy-languages.org/) - Uses subtitled street interviews to show how people speak in everyday situations.
 - [LingQ](https://www.lingq.com/en/) - Turns books and podcasts into lessons where you can save unfamiliar words for review.
 - [News in Slow Spanish](https://www.newsinslowspanish.com/) - Pairs spoken Spanish news with transcripts and explanations for different listening levels.
+- [PairSubs](https://pairsubs.com/docs) - Shows a second subtitle line in your own language on Netflix and YouTube in desktop Chrome and Firefox, so you can check a line while listening.
 - [Satori Reader](https://www.satorireader.com/) - Adds audio, grammar explanations, and kanji support to stories for intermediate Japanese readers.
 - [Tadoku Free Books](https://tadoku.org/japanese/en/free-books-en/) - Offers graded Japanese books to read online or download as printable PDFs.
 
