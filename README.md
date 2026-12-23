@@ -83,6 +83,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Dreaming Spanish](https://www.dreaming.com/spanish) - Organizes Spanish videos by difficulty so learners can follow stories with visual cues.
 - [Du Chinese](https://duchinese.net/) - Pairs graded Mandarin stories with audio for reading and listening practice.
 - [Easy Languages](https://www.easy-languages.org/) - Uses subtitled street interviews to show how people speak in everyday situations.
+- [JLPT Read](https://jlptread.com/jlpt-reading) - Pairs JLPT N5-N1 graded Japanese stories with synchronized audio, toggleable furigana, inline word lookups, and printable PDF writing worksheets.
 - [LingQ](https://www.lingq.com/en/) - Turns books and podcasts into lessons where you can save unfamiliar words for review.
 - [News in Slow Spanish](https://www.newsinslowspanish.com/) - Pairs spoken Spanish news with transcripts and explanations for different listening levels.
 - [Satori Reader](https://www.satorireader.com/) - Adds audio, grammar explanations, and kanji support to stories for intermediate Japanese readers.
