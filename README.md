@@ -85,6 +85,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Dreaming Spanish](https://www.dreaming.com/spanish) - Organizes Spanish videos by difficulty so learners can follow stories with visual cues.
 - [Du Chinese](https://duchinese.net/) - Pairs graded Mandarin stories with audio for reading and listening practice.
 - [Easy Languages](https://www.easy-languages.org/) - Uses subtitled street interviews to show how people speak in everyday situations.
+- [HSK Read](https://hskread.com/articles) - Offers short Chinese stories written for each HSK level, with optional pinyin and comprehension questions for reading practice.
 - [LingQ](https://www.lingq.com/en/) - Turns books and podcasts into lessons where you can save unfamiliar words for review.
 - [News in Slow Spanish](https://www.newsinslowspanish.com/) - Pairs spoken Spanish news with transcripts and explanations for different listening levels.
 - [PairSubs](https://pairsubs.com/docs) - Shows a second subtitle line in your own language on Netflix and YouTube in desktop Chrome and Firefox, so you can check a line while listening.
