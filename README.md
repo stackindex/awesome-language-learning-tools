@@ -56,6 +56,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Drops](https://languagedrops.com/) - Uses illustrated word games to practice vocabulary by topic.
 - [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) - Decodes 88 authentic Japanese tea packaging kanji terms (prefectures, cultivars, harvest flushes, JAS seals, and Reiwa era dates) with kana, romaji, and a companion daily reading quiz.
 - [jpdb](https://jpdb.io/) - Pairs vocabulary decks from Japanese novels and shows with lessons on the kanji in each word.
+- [Recordar Palabras](https://recordarpalabras.com/en) - Finds a word from how it sounds or what it means, then schedules spaced reviews using the sentence where you met it, for Spanish, English, French, and German.
 - [Skritter](https://skritter.com/) - Lets you practice writing Chinese characters and Japanese kanji stroke by stroke.
 - [WaniKani](https://www.wanikani.com/) - Uses memory aids and spaced reviews to teach Japanese kanji and vocabulary.
 - [Yapkin](https://yapkin.app/language-learning-chrome-extension) - Saves words from web pages as flashcards with their meaning and original sentence, using a Chrome extension for six languages.
