@@ -57,6 +57,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) - Decodes 88 authentic Japanese tea packaging kanji terms (prefectures, cultivars, harvest flushes, JAS seals, and Reiwa era dates) with kana, romaji, and a companion daily reading quiz.
 - [jpdb](https://jpdb.io/) - Pairs vocabulary decks from Japanese novels and shows with lessons on the kanji in each word.
 - [Skritter](https://skritter.com/) - Lets you practice writing Chinese characters and Japanese kanji stroke by stroke.
+- [VibeWords](https://vibewords-app.pages.dev/) - Lets learners add their own vocabulary and review it in both translation directions on a fixed spaced-repetition schedule on iPhone and iPad.
 - [WaniKani](https://www.wanikani.com/) - Uses memory aids and spaced reviews to teach Japanese kanji and vocabulary.
 - [Yapkin](https://yapkin.app/language-learning-chrome-extension) - Saves words from web pages as flashcards with their meaning and original sentence, using a Chrome extension for six languages.
 
