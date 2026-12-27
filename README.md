@@ -110,6 +110,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 ## Exam Preparation
 
+- [B1.coach](https://b1.coach/) - Lets you practice DTZ B1 listening and take a timed 33-question mock of the German "Leben in Deutschland" test, with AI feedback on speaking and writing as a paid option.
 - [Cambridge English Qualifications](https://www.cambridgeenglish.org/exams-and-tests/qualifications/preparation/) - Provides sample tests and vocabulary lists for paper and digital English exams by level.
 - [Dutch Exams](https://dutchexams.com/) - Offers timed Dutch practice tests for A1 and A2 integration exams and B1 Nt2 skills.
 - [HSK Mock](https://www.hskmock.com/) - Provides practice tests for the Chinese HSK and youth YCT exams.
