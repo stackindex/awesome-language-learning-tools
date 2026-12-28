@@ -90,6 +90,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [PairSubs](https://pairsubs.com/docs) - Shows a second subtitle line in your own language on Netflix and YouTube in desktop Chrome and Firefox, so you can check a line while listening.
 - [Satori Reader](https://www.satorireader.com/) - Adds audio, grammar explanations, and kanji support to stories for intermediate Japanese readers.
 - [Tadoku Free Books](https://tadoku.org/japanese/en/free-books-en/) - Offers graded Japanese books to read online or download as printable PDFs.
+- [Vako](https://vakolang.com/) - Plays 15 to 30 second clips of native Japanese, Korean or Spanish speakers on iPhone, with a transcript where you tap a word to see its meaning.
 
 ## Writing & Corrections
 
