@@ -85,6 +85,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Dreaming Spanish](https://www.dreaming.com/spanish) - Organizes Spanish videos by difficulty so learners can follow stories with visual cues.
 - [Du Chinese](https://duchinese.net/) - Pairs graded Mandarin stories with audio for reading and listening practice.
 - [Easy Languages](https://www.easy-languages.org/) - Uses subtitled street interviews to show how people speak in everyday situations.
+- [KanaPanel](https://kanapanel.com/) - Shows comics and manga one panel at a time with the speech bubbles as large text, so you can tap a word to hear it, see its meaning, and switch between scripts such as kana, romaji, and pinyin.
 - [LingQ](https://www.lingq.com/en/) - Turns books and podcasts into lessons where you can save unfamiliar words for review.
 - [News in Slow Spanish](https://www.newsinslowspanish.com/) - Pairs spoken Spanish news with transcripts and explanations for different listening levels.
 - [PairSubs](https://pairsubs.com/docs) - Shows a second subtitle line in your own language on Netflix and YouTube in desktop Chrome and Firefox, so you can check a line while listening.
