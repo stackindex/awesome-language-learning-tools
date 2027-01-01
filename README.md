@@ -73,6 +73,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 - [ELSA Speak](https://elsaspeak.com/en) - Analyzes spoken English and gives pronunciation feedback on individual sounds.
 - [Hear Dutch Here](https://www.heardutchhere.net/) - Pairs recordings of Dutch words, phrases, and longer passages with English translations.
+- [LetsFlash](https://letsflash.org/) - Marks the answer you speak to a beginner flashcard and scores your accent in Spanish, French, German, Italian, Portuguese, Dutch, Swedish, or Polish.
 - [Parle Français](https://getparle.app/app/) - Lets beginner French learners watch a subtitled dialogue, replay a line, and record and review their own reply on iPhone or iPad.
 - [RhinoSpike](https://rhinospike.com/) - Lets you request a native speaker’s recording of a text and record passages for other learners.
 - [Speak](https://www.speak.com/) - Runs spoken role-plays with an AI tutor that gives feedback on your responses.
